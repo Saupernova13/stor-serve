@@ -51,7 +51,7 @@ off, so spin it up rather than debugging the tunnel. A dev instance that is down
 - Port comes from `PORT` (via `env.local.bat` per tree, `env.local.sh` on Linux; default 3444).
 - Deploys are **artifact** deploys via `release.ps1 stor-serve` (ecosystem-deploy):
   the built product ships to prod, and prod's `data/` and 18 GB `shared/` are
-  never touched. See `.ecosystem/deploy/deploy.md`.
+  never touched. See `.ecosystem/my-services/release-a-service.md`.
 - Prod is not a git checkout — do all code work in the dev tree.
 
 ## Quick start (dev)
@@ -193,7 +193,7 @@ After editing `config.yml`, deploy with
   (Linux: `ss -ltnp | grep 3444` → `kill <pid>`)
 - **Libraries missing**: verify the path in `data/config.json` exists and is readable
 - **Share link 404**: token expired/revoked in `data/shares.json`, or the target moved
-- **Tunnel down**: `sc.exe query cloudflared`; see `.ecosystem/cloudflare/cloudflare.md`
+- **Tunnel down**: `sc.exe query cloudflared`; see `.ecosystem/network/cloudflare-tunnel.md`
 
 ## License
 
