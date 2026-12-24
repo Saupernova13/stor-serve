@@ -45,7 +45,7 @@ stor-serve is a professional file storage and sharing web application built with
 **Documentation**
 - `README.md` — usage guide and API reference
 - `CLOUDFLARE.md` — tunnel setup documentation
-- `C:\Users\RaaViVi\.ecosystem\storage\storage.md` — ecosystem integration guide
+- `C:\Users\RaaViVi\.ecosystem\my-services\stor-serve.md` — ecosystem integration guide
 
 ### Git History
 
@@ -146,7 +146,7 @@ d71decb docs: add comprehensive README
 
 ## Ecosystem Integration
 
-**Documentation:** `C:\Users\RaaViVi\.ecosystem\storage\storage.md`
+**Documentation:** `C:\Users\RaaViVi\.ecosystem\my-services\stor-serve.md`
 
 Matches ecosystem conventions:
 - Service runs on localhost (port 3444)
@@ -226,7 +226,7 @@ These can be added in future versions without architecture changes.
 
 See `README.md` for usage and API documentation.  
 See `CLOUDFLARE.md` for tunnel troubleshooting.  
-See `C:\Users\RaaViVi\.ecosystem\storage\storage.md` for ecosystem integration.
+See `C:\Users\RaaViVi\.ecosystem\my-services\stor-serve.md` for ecosystem integration.
 
 ## Dependencies
 
